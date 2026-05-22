@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lockshot | Skill Based Car Competitions</title>
+  <meta name="description" content="Lockshot is a skill-based South African car competition experience.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar" aria-label="Site header">
+    <a class="brand" href="#top" aria-label="Lockshot home">
+      <span class="brand-lock">Lock</span><span class="brand-shot">shot</span><span class="brand-score" aria-hidden="true">+30</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Desktop navigation">
+      <a href="#competitions">Competition</a>
+      <a href="#winners">Winners</a>
+      <a href="#how">About</a>
+      <a href="#rewards">Rewards</a>
+    </nav>
+
+    <nav class="top-actions" aria-label="Account actions">
+      <a class="account-action" href="#account" aria-label="Account">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="7" r="4"></circle>
+          <path d="M4 21c1.4-4.4 4.1-6.6 8-6.6s6.6 2.2 8 6.6"></path>
+        </svg>
+      </a>
+      <button type="button" class="cart-icon" data-open-cart aria-label="Open entry slip">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.2 11.2h10.9L21 7H7"></path>
+          <circle cx="9" cy="20" r="1.7"></circle>
+          <circle cx="18" cy="20" r="1.7"></circle>
+        </svg>
+        <span data-cart-count>0</span>
+      </button>
+      <a class="login-button" href="#account">Log in</a>
+      <button type="button" class="menu-action" data-open-menu aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 6h16"></path>
+          <path d="M4 12h16"></path>
+          <path d="M4 18h16"></path>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" role="img" aria-label="Red performance car at night"></div>
+      <div class="hero-shade"></div>
+
+      <div class="countdown" aria-label="Game countdown">
+        <div class="count-label"><strong>Game</strong><span>Ends:</span></div>
+        <div><strong data-days>02</strong><span>Days</span></div>
+        <div><strong data-hours>05</strong><span>Hours</span></div>
+        <div><strong data-minutes>00</strong><span>Minutes</span></div>
+        <div><strong data-seconds>01</strong><span>Seconds</span></div>
+      </div>
+
+      <div class="hero-message">
+        <p>Spot the ball</p>
+        <h1 id="hero-title">Lock the shot</h1>
+        <a class="play-button" href="#competitions">Play now</a>
+        <div class="slider-dots" aria-hidden="true">
+          <span class="active"></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="pay-strip" aria-label="Payment methods">
+      <span>Ozow</span>
+      <span>OTT voucher</span>
+      <span>G Pay</span>
+      <span>Apple Pay</span>
+      <span>Visa</span>
+      <span>Mastercard</span>
+      <span>Bitcoin</span>
+    </section>
+
+    <section class="trust-strip" aria-label="Lockshot stats">
+      <span><strong>46,000+</strong> Prizes Won</span>
+      <span><strong>SA</strong> Skill Based Competition</span>
+      <span><strong>R1m+</strong> Cash Alternatives</span>
+    </section>
+
+    <section class="section competitions" id="competitions" aria-labelledby="competitions-title">
+      <div class="section-title">
+        <h2 id="competitions-title">Cars on Offer</h2>
+        <a href="#competitions">View all</a>
+      </div>
+
+      <div class="cars">
+        <article class="car-card">
+          <div class="card-copy">
+            <span>BMW</span>
+            <h3>M340i</h3>
+            <p>Or take <strong>R1,091,600</strong> cash</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1614200179396-2bdb77ebf81b?auto=format&fit=crop&w=900&q=84" alt="BMW competition car">
+          <div class="card-foot">
+            <strong>R96.60</strong>
+            <button type="button" data-add="BMW M340i" data-price="96.60">
+              <span>Add</span>
+              <i data-lucide="chevrons-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="car-card">
+          <div class="card-copy">
+            <span>Renault</span>
+            <h3>Kwid 1.0 Tech</h3>
+            <p>Or take <strong>R173,600</strong> cash</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=900&q=84" alt="Renault competition car">
+          <div class="card-foot">
+            <strong>R11.60</strong>
+            <button type="button" data-add="Renault Kwid" data-price="11.60">
+              <span>Add</span>
+              <i data-lucide="chevrons-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="car-card">
+          <div class="card-copy">
+            <span>Volkswagen</span>
+            <h3>Golf GTI</h3>
+            <p>Or take <strong>R726,400</strong> cash</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=900&q=84" alt="Volkswagen GTI competition car">
+          <div class="card-foot">
+            <strong>R66.40</strong>
+            <button type="button" data-add="Volkswagen Golf GTI" data-price="66.40">
+              <span>Add</span>
+              <i data-lucide="chevrons-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="car-card">
+          <div class="card-copy">
+            <span>Toyota</span>
+            <h3>Fortuner GD-6</h3>
+            <p>Or take <strong>R597,200</strong> cash</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1655720357970-f8f5312ff01f?auto=format&fit=crop&w=900&q=84" alt="Toyota SUV competition car">
+          <div class="card-foot">
+            <strong>R43.00</strong>
+            <button type="button" data-add="Toyota Fortuner" data-price="43.00">
+              <span>Add</span>
+              <i data-lucide="chevrons-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <article class="car-card">
+          <div class="card-copy">
+            <span>Audi</span>
+            <h3>A1 30 TFSI</h3>
+            <p>Or take <strong>R424,700</strong> cash</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&w=900&q=84" alt="Audi hatchback competition car">
+          <div class="card-foot">
+            <strong>R28.10</strong>
+            <button type="button" data-add="Audi A1" data-price="28.10">
+              <span>Add</span>
+              <i data-lucide="chevrons-right"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-panel">
+      <div class="phone-shot">
+        <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=900&q=82" alt="Football action for spot the ball game">
+        <button class="ball-point active" type="button" style="--x: 62%; --y: 38%;" aria-label="Selected ball position"></button>
+        <button class="ball-point" type="button" style="--x: 44%; --y: 52%;" aria-label="Alternative ball position"></button>
+        <button class="ball-point" type="button" style="--x: 73%; --y: 56%;" aria-label="Alternative ball position"></button>
+      </div>
+      <div class="feature-copy">
+        <span>Skill game</span>
+        <h2>Spot it. Lock it. Submit.</h2>
+        <p>Every entry is tied to a spot-the-ball selection. Use your judgement, place your marker, and submit before the timer hits zero.</p>
+        <a class="mini-cta" href="#competitions">Try a Lockshot</a>
+      </div>
+    </section>
+
+    <section class="section how" id="how">
+      <h2>How Lockshot Works</h2>
+      <div class="steps">
+        <article><strong>1</strong><span>Pick a car</span></article>
+        <article><strong>2</strong><span>Spot the ball</span></article>
+        <article><strong>3</strong><span>Submit entries</span></article>
+      </div>
+    </section>
+
+    <section class="section winners" id="winners">
+      <div class="section-title">
+        <h2>Recent Winners</h2>
+        <a href="#competitions">Enter next</a>
+      </div>
+      <div class="winner-list">
+        <article>
+          <div class="winner-avatar">TM</div>
+          <div>
+            <strong>Thabo M.</strong>
+            <span>Durban</span>
+            <p>Took the cash alternative on a weekend hatchback competition.</p>
+          </div>
+        </article>
+        <article>
+          <div class="winner-avatar">AK</div>
+          <div>
+            <strong>Anele K.</strong>
+            <span>Johannesburg</span>
+            <p>Closest placement in the SUV spot-the-ball challenge.</p>
+          </div>
+        </article>
+        <article>
+          <div class="winner-avatar">LM</div>
+          <div>
+            <strong>Lara M.</strong>
+            <span>Cape Town</span>
+            <p>Won bonus entries through the referral rewards board.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="rewards" id="rewards">
+      <div>
+        <span>Rewards</span>
+        <h2>Invite friends. Get more shots.</h2>
+        <p>Give your friends a Lockshot link and earn bonus entries when they join a live competition.</p>
+      </div>
+      <a class="play-button reward-button" href="#competitions">Get my link</a>
+    </section>
+
+    <section class="section faqs" id="faqs">
+      <h2>FAQs</h2>
+      <details>
+        <summary>Is Lockshot luck or skill?</summary>
+        <p>Lockshot is built around a spot-the-ball skill challenge. Players choose where they believe the missing ball should be before submitting entries.</p>
+      </details>
+      <details>
+        <summary>Can I take cash instead of the car?</summary>
+        <p>Each competition can show a cash alternative. The exact amount is listed on the prize card.</p>
+      </details>
+      <details>
+        <summary>How do I enter?</summary>
+        <p>Choose a car, add entries, continue to the game, place your ball marker, and submit before the countdown closes.</p>
+      </details>
+    </section>
+
+    <section class="section account-section" id="account">
+      <div class="account-grid">
+        <div class="account-copy">
+          <span>Player account</span>
+          <h2>Join Lockshot to enter.</h2>
+          <p>Create an account before buying entries. Your attempts, scores, high scores, and prize history will live here.</p>
+          <div class="account-status-card" data-account-card>
+            <strong data-account-state>Not signed in</strong>
+            <span data-account-detail>Create an account or log in to start playing.</span>
+          </div>
+        </div>
+
+        <div class="auth-card">
+          <div class="auth-tabs" role="tablist" aria-label="Account options">
+            <button class="is-active" type="button" data-auth-tab="signup">Create account</button>
+            <button type="button" data-auth-tab="login">Log in</button>
+          </div>
+
+          <form class="auth-form is-active" data-auth-form="signup">
+            <label>
+              Full name
+              <input type="text" data-signup-name placeholder="Your name">
+            </label>
+            <label>
+              Email or mobile number
+              <input type="text" data-signup-contact placeholder="you@example.com">
+            </label>
+            <label>
+              Password
+              <input type="password" data-signup-password placeholder="Create a password">
+            </label>
+            <button type="submit">Create account</button>
+          </form>
+
+          <form class="auth-form" data-auth-form="login">
+            <label>
+              Email or mobile number
+              <input type="text" data-login-contact placeholder="you@example.com">
+            </label>
+            <label>
+              Password
+              <input type="password" data-login-password placeholder="Your password">
+            </label>
+            <button type="submit">Log in</button>
+          </form>
+
+          <p class="auth-message" data-auth-message>Account is required before entries can be added.</p>
+          <button class="sign-out-button" type="button" data-sign-out hidden>Sign out</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="checkout-section" id="checkout" aria-labelledby="checkout-title">
+      <div class="checkout-copy">
+        <span>Secure checkout</span>
+        <h2 id="checkout-title">Payment page.</h2>
+        <p>Review your basket, choose a payment method, and continue to the skill game. This is a prototype checkout ready for a real payment gateway.</p>
+      </div>
+
+      <form class="checkout-card">
+        <div class="checkout-summary">
+          <span>Basket</span>
+          <strong data-checkout-items>No entries yet</strong>
+          <p data-checkout-detail>Add a car entry above to build your basket.</p>
+        </div>
+
+        <div class="method-grid" aria-label="Payment methods">
+          <label><input type="radio" name="method" checked> Card</label>
+          <label><input type="radio" name="method"> Ozow</label>
+          <label><input type="radio" name="method"> Apple Pay</label>
+          <label><input type="radio" name="method"> OTT</label>
+        </div>
+
+        <label class="checkout-field">
+          Email or mobile number
+          <input type="text" placeholder="you@example.com">
+        </label>
+
+        <div class="checkout-total">
+          <span>Total to pay</span>
+          <strong data-checkout-total>R0.00</strong>
+        </div>
+        <p class="checkout-status" data-checkout-status>Payment gateway will connect here.</p>
+
+        <button class="pay-button" type="button" data-start-game>
+          <span>Pay now</span>
+          <i data-lucide="lock-keyhole"></i>
+        </button>
+      </form>
+    </section>
+
+    <section class="game-section" id="game" aria-labelledby="game-title">
+      <div class="game-head">
+        <div>
+          <span>Game choice</span>
+          <h2 id="game-title">Play Lockshot.</h2>
+        </div>
+        <strong data-game-status>No entries unlocked yet</strong>
+      </div>
+
+      <div class="game-picker stable-games" aria-label="Choose a skill game">
+        <button class="game-choice is-active" type="button" data-game-choice="penalty">
+          <strong>Penalty Lock</strong>
+          <span>Tap the fast-moving ball inside the goal.</span>
+        </button>
+        <button class="game-choice" type="button" data-game-choice="gear">
+          <strong>Gear Shift Lock</strong>
+          <span>Tap the perfect shift zone.</span>
+        </button>
+        <button class="game-choice" type="button" data-game-choice="drift">
+          <strong>Drift Line Lock</strong>
+          <span>Trace the cleanest racing line.</span>
+        </button>
+      </div>
+
+      <div class="play-area" data-game-area="spot" hidden>
+        <div class="spot-board" data-spot-board>
+          <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=1400&q=86" alt="Spot the ball football challenge">
+          <button class="spot-marker" type="button" data-spot-marker aria-label="Your selected ball position"></button>
+          <p data-game-note>Pay for entries, then place your marker where the missing ball should be.</p>
+        </div>
+
+        <div class="spot-panel">
+          <div>
+            <span>Attempts left</span>
+            <strong data-attempts-left>0</strong>
+          </div>
+          <div>
+            <span>This score</span>
+            <strong data-current-score>-</strong>
+          </div>
+          <div>
+            <span>Your high score</span>
+            <strong data-player-high-score>0</strong>
+          </div>
+          <button class="submit-game" type="button" data-submit-spot disabled>Submit Lockshot</button>
+        </div>
+      </div>
+
+      <div class="play-area penalty-game is-active" data-game-area="penalty">
+        <div class="penalty-board" data-penalty-board>
+          <div class="goal-frame" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <button class="penalty-ball" type="button" data-penalty-ball aria-label="Moving ball"></button>
+          <button class="penalty-tap" type="button" data-penalty-tap aria-label="Your tap position"></button>
+          <strong class="tap-pop" data-tap-pop aria-live="polite"></strong>
+          <p data-penalty-note>Pay for entries, then one entry unlocks a full 3-shot round.</p>
+          <div class="game-overlay is-open" data-penalty-start-screen>
+            <div class="game-overlay-card">
+              <h3>Penalty Lock Challenge</h3>
+              <p>Tap closest to the moving ball inside the goal. One paid round gives you 3 shots, and each shot gets faster.</p>
+              <button type="button" data-start-penalty>Start Game</button>
+            </div>
+          </div>
+          <div class="game-overlay" data-penalty-end-screen>
+            <div class="game-overlay-card">
+              <h3>Game Complete</h3>
+              <p>Your final round score is <strong data-penalty-final-score>0</strong>. Get more rounds to try beat your high score.</p>
+              <button type="button" data-buy-more-tries>Pay for more tries</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="spot-panel">
+          <div>
+            <span>Rounds left</span>
+            <strong data-penalty-attempts-left>0</strong>
+          </div>
+          <div>
+            <span>Shot</span>
+            <strong data-penalty-shot-count>1 / 3</strong>
+          </div>
+          <div>
+            <span>Round score</span>
+            <strong data-penalty-current-score>-</strong>
+          </div>
+          <div>
+            <span>Your high score</span>
+            <strong data-penalty-high-score>0</strong>
+          </div>
+          <button class="submit-game" type="button" data-reset-penalty disabled>Round in progress</button>
+        </div>
+      </div>
+
+      <div class="play-area gear-game" data-game-area="gear">
+        <div class="gear-board" data-gear-board>
+          <div class="rev-dial">
+            <span>RPM</span>
+            <strong data-gear-rpm>0</strong>
+            <div class="shift-zone" aria-hidden="true"></div>
+            <div class="rev-needle" data-gear-needle></div>
+          </div>
+          <strong class="tap-pop" data-gear-pop aria-live="polite"></strong>
+          <p data-gear-note>Pay for entries, then start the rev challenge. Tap inside the green zone.</p>
+          <div class="game-overlay is-open" data-gear-start-screen>
+            <div class="game-overlay-card">
+              <h3>Gear Shift Lock</h3>
+              <p>Hit the perfect green shift zone. One paid round gives you 3 shifts, and each shift gets faster.</p>
+              <button type="button" data-start-gear>Start Game</button>
+            </div>
+          </div>
+          <div class="game-overlay" data-gear-end-screen>
+            <div class="game-overlay-card">
+              <h3>Shift Complete</h3>
+              <p>Your final round score is <strong data-gear-final-score>0</strong>. Pay for more tries to chase a better high score.</p>
+              <button type="button" data-buy-more-gear>Pay for more tries</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="spot-panel">
+          <div>
+            <span>Rounds left</span>
+            <strong data-gear-rounds-left>0</strong>
+          </div>
+          <div>
+            <span>Shift</span>
+            <strong data-gear-shift-count>1 / 3</strong>
+          </div>
+          <div>
+            <span>Round score</span>
+            <strong data-gear-score>-</strong>
+          </div>
+          <div>
+            <span>Your high score</span>
+            <strong data-gear-high-score>0</strong>
+          </div>
+          <button class="submit-game" type="button" data-gear-tap disabled>Shift Now</button>
+        </div>
+      </div>
+
+      <div class="play-area drift-game" data-game-area="drift">
+        <div class="drift-board" data-drift-board>
+          <svg class="drift-paths" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path class="ideal-line" data-ideal-line d="M10 76 C24 42, 42 34, 55 49 S78 78, 91 27"></path>
+            <path class="player-line" data-player-line d=""></path>
+          </svg>
+          <strong class="tap-pop" data-drift-pop aria-live="polite"></strong>
+          <p data-drift-note>Pay for entries, then trace the racing line from left to right.</p>
+          <div class="game-overlay is-open" data-drift-start-screen>
+            <div class="game-overlay-card">
+              <h3>Drift Line Lock</h3>
+              <p>Memorise the green racing line, then trace it smoothly. One paid round gives you one draw.</p>
+              <button type="button" data-start-drift>Start Game</button>
+            </div>
+          </div>
+          <div class="game-overlay" data-drift-end-screen>
+            <div class="game-overlay-card">
+              <h3>Drift Complete</h3>
+              <p>Your score is <strong data-drift-final-score>0</strong>. Pay for more tries to run it again.</p>
+              <button type="button" data-buy-more-drift>Pay for more tries</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="spot-panel">
+          <div>
+            <span>Rounds left</span>
+            <strong data-drift-rounds-left>0</strong>
+          </div>
+          <div>
+            <span>This score</span>
+            <strong data-drift-score>-</strong>
+          </div>
+          <div>
+            <span>Your high score</span>
+            <strong data-drift-high-score>0</strong>
+          </div>
+          <button class="submit-game" type="button" data-submit-drift disabled>Submit Drift</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top"><span>Lock</span><span>shot</span></a>
+    <p>South African skill-based car competitions. Built for bold prizes, clean entries, and clear game rules.</p>
+    <div>
+      <a href="#competitions">Cars</a>
+      <a href="#how">How it works</a>
+      <a href="#faqs">FAQs</a>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile navigation">
+    <a class="active" href="#top"><i data-lucide="home"></i><span>Home</span></a>
+    <a href="#competitions"><i data-lucide="car"></i><span>Enter Now</span></a>
+    <a href="#account"><i data-lucide="user"></i><span>Account</span></a>
+  </nav>
+
+  <button class="chat-button" type="button" aria-label="Open chat"><i data-lucide="message-square"></i></button>
+
+  <div class="menu-overlay" data-menu-overlay aria-hidden="true">
+    <button type="button" class="menu-close" data-close-menu aria-label="Close menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M6 6l12 12"></path>
+        <path d="M18 6L6 18"></path>
+      </svg>
+    </button>
+    <nav class="menu-links" aria-label="Menu navigation">
+      <a href="#competitions">Competitions</a>
+      <a href="#winners">Winners</a>
+      <a href="#account">My Account</a>
+      <a href="#rewards">Rewards</a>
+      <a href="#how">How to Play</a>
+      <a href="#winners">Rising Stars</a>
+      <a href="#faqs">FAQs</a>
+    </nav>
+  </div>
+
+  <aside class="entry-slip" data-cart-drawer aria-label="Entry slip" aria-hidden="true">
+    <button class="slip-close" type="button" data-close-cart aria-label="Close entry slip"><i data-lucide="x"></i></button>
+    <div class="slip-price">
+      <strong data-slip-price>R96.60</strong>
+      <span data-slip-name>BMW M340i</span>
+    </div>
+
+    <div class="quantity-area">
+      <span>Quantity</span>
+      <div class="quantity-control">
+        <button type="button" data-slip-step="-1" aria-label="Decrease entries">-</button>
+        <strong data-slip-qty>1</strong>
+        <button type="button" data-slip-step="1" aria-label="Increase entries">+</button>
+      </div>
+      <p>Tickets for this prize</p>
+    </div>
+
+    <div class="bulk-box" aria-label="Bulk buy discounts">
+      <strong>Bulk buy discounts</strong>
+      <div class="bulk-options">
+        <button type="button" data-bulk-qty="3" data-discount="5">
+          <span>3</span>
+          <em>-5%</em>
+        </button>
+        <button type="button" data-bulk-qty="5" data-discount="10">
+          <span>5</span>
+          <em>-10%</em>
+        </button>
+        <button type="button" data-bulk-qty="10" data-discount="15">
+          <span>10</span>
+          <em>-15%</em>
+        </button>
+      </div>
+    </div>
+
+    <button class="basket-button" type="button" data-confirm-add>
+      <span>Add to basket</span>
+      <i data-lucide="chevrons-right"></i>
+    </button>
+  </aside>
+  <div class="scrim" data-scrim></div>
+</body>
+</html>
